@@ -73,8 +73,4 @@ python adventure_game.py
 
 4. Follow the instructions displayed in the terminal and enjoy the game!
 
-## Author
 
-**Sawaf22**
-
-[GitHub Profile](https://github.com/Sawaf22)
